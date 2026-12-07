@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [eQA](https://github.com/zsaaupo/eQA) & [CRM](https://github.com/zsaaupo/CRM)
 
-- 🌱 I’m currently learning **JS and React**
+- 🌱 I’m currently learning **Laravel**
 
 - 👯 I’m looking to collaborate on **interesting, complex and challenging Django project**
 
